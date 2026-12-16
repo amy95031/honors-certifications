@@ -19,6 +19,7 @@ Awards, scholarships, and certifications of **Chia-Yu (Millie) Liu**, each linke
 
 | Year | Certification | Issuer | Evidence |
 |---|---|---|---|
+| 2026 | **Good Clinical Practice**: NIDA Clinical Trials Network course, all modules passed (valid through 2029) | NIDA Clinical Trials Network, NDAT CTN Clinical Coordinating Center | [📄 Certificate](certs/nida-ctn-gcp-2026.jpg) |
 | 2025 | **Gemini Certified Educator** (valid through 2028) | Google for Education | [📄 Certificate](certs/gemini-certified-educator-2025.jpg) |
 | 2025 | **Clinical Care for Autistic Adults** (6.25 AMA PRA Category 1 Credits™) | Harvard Medical School | [📄 Certificate](certs/harvard-autistic-adults-2025.jpg) |
 | 2024 | **Fellows Program in Aging, Hearing and Public Health** | Johns Hopkins Cochlear Center for Hearing and Public Health | [📄 Certificate](certs/jhu-fellows-2024.jpg) |
